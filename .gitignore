@@ -1,0 +1,32 @@
+# Python virtual environment
+.venv/
+venv/
+
+# PyCharm configuration
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+
+# macOS system files
+.DS_Store
+
+# Logs
+*.log
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Testing cache
+.pytest_cache/
