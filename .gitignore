@@ -30,3 +30,7 @@ token.json
 
 # Testing cache
 .pytest_cache/
+
+# Private user configuration
+config/search_preferences.json
+config/candidate_profile.json
