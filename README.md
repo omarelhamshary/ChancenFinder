@@ -131,13 +131,13 @@ All communications require human review and approval. Messages are sent manually
 ## Technology Stack
 
 | Technology | Purpose | Status |
-| --- | --- | --- |
+|  | --- | --- |
 | Python 3.12 | Programming language | Configured |
 | PyCharm | Development environment | Configured |
 | Git | Version control | Configured |
 | GitHub | Remote repository | Configured |
 | Ollama | Local LLM inference | Installed |
-| SmolLM2 1.7B | Initial AI model | Installed |
+| Qwen3 4B | Initial AI model | Installed |
 | FastAPI | Backend API framework | Planned |
 | Pydantic | Data validation | Planned |
 | LangGraph | AI agent orchestration | Planned |
