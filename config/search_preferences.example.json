@@ -5,5 +5,12 @@
     "Delivery Manager"
   ],
   "excluded_keywords": [],
-  "results_per_keyword": 8
+  "results_per_keyword": 8,
+  "posted_limit": "week",
+  "sort_by": "date",
+  "include_comments": false,
+  "require_hiring_intent": true,
+  "require_technology_role": true,
+  "require_relevant_role": true,
+  "exclude_minimum_experience_at": 12
 }
